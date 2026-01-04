@@ -1,0 +1,20 @@
+{
+  "gateway_id": "amazon-connect-gateway-c9wegiesue",
+  "gateway_name": "amazon-connect-gateway",
+  "gateway_url": "https://amazon-connect-gateway-c9wegiesue.gateway.bedrock-agentcore.us-west-2.amazonaws.com/mcp",
+  "region": "us-west-2",
+  "account_id": "991727053196",
+  "execution_role_arn": "arn:aws:iam::991727053196:role/agentcore-amazon-connect-gateway-role",
+  "invoke_role_arn": "arn:aws:iam::991727053196:role/agentcore-amazon-connect-gateway-invoke-role",
+  "targets": {
+    "search": {
+      "target_id": "IT0DJZVWRL",
+      "target_name": "search",
+      "lambda_arn": "arn:aws:lambda:us-west-2:991727053196:function:AgentCoreLambdaTestFunction",
+      "tools_count": 1,
+      "tool_names": [
+        "query_order"
+      ]
+    }
+  }
+}
